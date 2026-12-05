@@ -79,6 +79,22 @@
         "addresses": {},
         "labels": {}
       }
+    },
+    {
+      "ts": 1796455938.43635,
+      "coverage": {
+        "btc": 0,
+        "eth": 0
+      },
+      "btc": {
+        "total": 0,
+        "addresses": {}
+      },
+      "eth": {
+        "total": 0,
+        "addresses": {},
+        "labels": {}
+      }
     }
   ]
 }
