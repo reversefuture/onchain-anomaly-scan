@@ -1,22 +1,6 @@
 {
   "snapshots": [
     {
-      "ts": 1796403458.9800236,
-      "coverage": {
-        "btc": 0,
-        "eth": 0
-      },
-      "btc": {
-        "total": 0,
-        "addresses": {}
-      },
-      "eth": {
-        "total": 0,
-        "addresses": {},
-        "labels": {}
-      }
-    },
-    {
       "ts": 1796428392.7685442,
       "coverage": {
         "btc": 0,
@@ -130,6 +114,22 @@
     },
     {
       "ts": 1796630081.1383982,
+      "coverage": {
+        "btc": 0,
+        "eth": 0
+      },
+      "btc": {
+        "total": 0,
+        "addresses": {}
+      },
+      "eth": {
+        "total": 0,
+        "addresses": {},
+        "labels": {}
+      }
+    },
+    {
+      "ts": 1796680074.9967551,
       "coverage": {
         "btc": 0,
         "eth": 0
