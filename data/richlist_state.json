@@ -127,6 +127,22 @@
         "addresses": {},
         "labels": {}
       }
+    },
+    {
+      "ts": 1797557303.1911342,
+      "coverage": {
+        "btc": 0,
+        "eth": 0
+      },
+      "btc": {
+        "total": 0,
+        "addresses": {}
+      },
+      "eth": {
+        "total": 0,
+        "addresses": {},
+        "labels": {}
+      }
     }
   ]
 }
